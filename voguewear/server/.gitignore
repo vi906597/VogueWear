@@ -1,0 +1,23 @@
+
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build files
+dist/
+server/dist/
+
+# Environment files - never upload secrets
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db

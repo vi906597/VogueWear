@@ -1,0 +1,85 @@
+
+.admin-customers-page {
+  width: 100%;
+}
+
+.admin-customers-page h1 {
+  font-size: 27px;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.admin-customers-page > p {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.customers-error {
+  padding: 12px 15px;
+  background: #ffecec;
+  color: #d93025;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.customers-container {
+  background: #fff;
+  padding: 25px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.customers-container h2 {
+  font-size: 19px;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.customers-empty {
+  color: #888;
+  padding: 20px 0;
+}
+
+.customers-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.customers-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.customers-table th {
+  background: #f7f7f7;
+  padding: 15px;
+  text-align: left;
+  color: #555;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.customers-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+  font-size: 13px;
+}
+
+.customers-table tr:hover {
+  background: #fffdf5;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .admin-customers-page h1 {
+    font-size: 23px;
+  }
+
+  .customers-container {
+    padding: 15px;
+  }
+}
